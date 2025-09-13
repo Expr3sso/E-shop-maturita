@@ -1,0 +1,239 @@
+.cartItem{
+    display: flex;
+    flex-direction: row;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    width: 100%;
+    height: 150px;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.136);
+    margin-bottom: 2rem;
+    cursor: pointer;
+    flex-wrap: wrap;
+    flex-basis: 100%;
+    border-radius: 5px;
+}
+
+.cartItem:hover{
+    box-shadow: 0 0px 35px 5px rgba(0,0,0,.15);
+}
+
+.cartItem img{
+    width: 150px;
+    height: 150px;
+    margin-left: 2em;
+}
+
+.celkCena{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    font-size: 1.4em;
+    color: #9B55CA;
+    margin-right: 1.5em;
+}
+
+.total-price{
+    margin-top: -5px;
+    
+}
+
+.cart{
+    display: flex;
+    flex-direction: column;
+}
+
+.addressInput{
+    display: flex;
+    width: 994px;
+    height: 40px;
+    font-size: 1.05em;
+    background-color: rgb(250, 250, 250);
+}
+
+.qty{
+    display: flex;
+    flex-direction: column;
+    flex: 0;
+}
+
+.cartImg{
+    margin-right: 2rem;
+}
+
+.finishOrder{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.finishOrder a{
+    width: auto !important;
+    font-size: 1.3em !important;
+}
+
+.cenaks{
+    font-size: 0.75em !important;
+    margin-top: -25px !important;
+    margin-bottom: -5px !important;
+    color: rgb(199, 199, 199) !important;
+}
+
+.cartItem h3{
+    font-size: 1.25em;
+}
+
+#odstranitBtn{
+    margin-bottom: -5px !important;
+}
+
+.product-price {
+    display: flex;
+    flex-direction: column;
+    flex: 1;  
+    align-items: end;
+    margin-right: 2em;
+}
+
+.upravitBtn{
+    text-align: right;
+    font-size: 0.8em;
+    width: 155px;
+}
+
+.cena{
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-top: -3px;
+}
+
+.cartImg{
+    display: flex;
+    flex: 0;
+}
+
+.kvantita{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.cislo{
+    border: 1px solid rgba(0, 0, 0, 0.136);
+    border-radius: 5px;
+    width: 50px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.plus, .minus{
+    border: 1px solid rgba(0, 0, 0, 0.136);
+    border-radius: 25px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(240, 240, 240);
+}
+
+.minus:hover, .plus:hover{
+    transition: 0.25s;
+    cursor: pointer;
+    box-shadow: 0 0px 5px 2px rgba(0,0,0,.15);
+}
+
+.finishOrder{
+    margin-bottom: 2rem;
+}
+
+.selectionItem{
+    display: flex;
+    flex-direction: row;
+    border: 1px solid black;
+    border-radius: 3px;
+    height: 50px;
+    align-items: center;
+    margin-bottom: 1em;
+    transition: 0.3s ease-in-out;
+    width: 1000px;
+    margin-top: 1rem;
+}
+
+.completeOrder{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    align-items: center;
+}
+
+.selectionItem.active {
+    border: 1px solid #9B55CA;
+    background-color: #fae6ff; /* Světle zelené pozadí */
+}
+
+.selectionItem input{
+    margin-left: 20px;
+}
+
+.selectionItem input[type="radio"] {
+    appearance: none; /* Odstraní výchozí styl */
+    width: 15px; /* Velikost kuličky */
+    height: 15px;
+    border: 2px solid purple; /* Fialový okraj */
+    border-radius: 50%;
+    display: inline-block;
+    position: relative;
+    margin-right: 10px; /* Odsazení od textu */
+    cursor: pointer;
+    transition: 0.3s ease-in-out; 
+}
+
+/* Styl pro zaškrtnutou radio kuličku */
+.selectionItem input[type="radio"]:checked {
+    background-color: purple; /* Vyplněná fialová barva */
+    border: 2px solid purple;
+}
+
+/* Přidá vnitřní puntík po zaškrtnutí */
+.selectionItem input[type="radio"]:checked::before {
+    content: "";
+    width: 7px; /* Velikost vnitřního puntíku */
+    height: 7px;
+    background-color: white; /* Bílý vnitřek */
+    border-radius: 50%;
+    position: absolute;
+    top: 45%;
+    left: 45%;
+    transform: translate(-50%, -50%);
+}
+
+.selectionItem p {
+    margin-top: 2px;
+    margin-bottom: 0px;
+    display: flex;
+    align-items: center;
+}
+
+.finishO{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+@media(max-width: 1400px){
+    .selectionItem{
+        width: 390px;
+    }
+
+    .delivery input{
+        width: 385px;
+    }
+}

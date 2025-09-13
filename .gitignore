@@ -1,0 +1,14 @@
+# Composer
+/vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+.env
+
+# Config
+config.php

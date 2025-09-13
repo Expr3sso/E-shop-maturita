@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Vrstva_2" data-name="Vrstva 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #9b55ca;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        fill: #fff;
+        stroke: #fff;
+      }
+
+      .cls-3 {
+        fill: #9b55ca;
+      }
+    </style>
+  </defs>
+  <g id="Vrstva_1-2" data-name="Vrstva 1">
+    <rect class="cls-3" width="32" height="32"/>
+    <path class="cls-1" d="M27.42,8.55l-7.42,7.45s-4,3-8,0l-7.42-7.45"/>
+    <line class="cls-1" x1="4.58" y1="23.45" x2="10.5" y2="14.5"/>
+    <line class="cls-1" x1="27.42" y1="23.45" x2="21.49" y2="14.5"/>
+    <path class="cls-2" d="M13.66,28.91l-.16-10.41h-3v-4h3l.5-4.5c0-5,7-4,7-4v3c-5-1-4,5-4,5h3v4h-3l-.24,10.91"/>
+  </g>
+</svg>

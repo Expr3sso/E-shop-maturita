@@ -1,0 +1,509 @@
+
+.profileTitle{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background-color: #ececec;
+    height: 9dvh;
+    align-items: center;
+    margin-bottom: 25px;
+    border-radius: 3px;
+}
+
+.profileLogTitle{
+    flex: 1;
+    font-size: 1.1em;
+}
+
+.profileTitle p{
+    margin: 40px;
+}
+
+.productList{
+    text-align: center;
+}
+
+.profileLogout a{
+    text-decoration: none;
+    background-color: #9B55CA;
+    color: whitesmoke;
+    padding: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 3px;
+    font-size: 1.05em;
+}
+
+.profileLogout a:hover{
+    background-color: #b385d1;
+    transition: 0.5s;
+}
+
+.divRow{
+    display: flex;
+    flex-direction: row;
+}
+
+.divColumn{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+.divColumn:nth-child(2){
+    width: 300px;
+}
+
+.profileLogout a{
+    display: flex;
+    align-items: center;
+}
+
+.upravitBtn{
+    background-color: #9B55CA;
+    border-radius: 3px;
+    font-size: 1.05em;
+    border: none;
+    padding-right: 25px;
+    padding-left: 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: whitesmoke;
+}
+
+.upravitBtn:hover{
+    background-color: #b385d1;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.adminSection{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.catCreate input, .prodCreate input, .prodUpdate input, .prodDelete input, .editUserForm input, .editUserForm select {
+    height: 25px;
+    font-size: 1.05em;
+    width: 30dvh;
+    margin-bottom: 10px;
+}
+
+.catCreate label, .prodCreate label, .prodUpdate input, .prodDelete input{
+    font-size: 1.1em;
+}
+
+.profileSection article:last-child{
+    margin-left: 3rem;
+}
+
+.profileSection article{
+    margin-bottom: 1rem;
+}
+
+.categorySelection{
+    width: 30dvh;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.catArt{
+    margin-bottom: 25px;
+}
+
+#changePassword{
+    display: none;
+}
+
+#changePassword input{
+    height: 30px;
+    width: 250px;
+    font-size: 1.05em;
+    margin-bottom: 15px;
+}
+
+#changePassword strong{
+    color: red;
+}
+
+.profile-content{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+}
+
+.objednavky{
+    margin-left: 3rem;
+}
+
+#editProfile{
+    display: none;
+}
+
+#editProfile input{
+    font-size: 1em;
+    height: 30px;
+    width: 250px;
+}
+
+#editProfBt{
+    margin-top: 1rem;
+}
+
+#editDelivery{
+    display: none;
+}
+
+#editDelivery input{
+    font-size: 1em;
+    height: 30px;
+    width: 250px;
+}
+
+#userForm{
+    text-align: center;
+}
+
+#editUserForm{
+    text-align: center;
+}
+
+#editUserForm input, #editUserForm select{
+    margin-bottom: 20px;
+}
+
+.adminOdkazy{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+
+.adminOdkaz{
+    text-decoration: none;
+    font-size: 1.1em;
+    color: #9B55CA;
+    margin-bottom: 15px;
+}
+
+.adminOdkaz:hover{
+    color: #b385d1;
+    transition: 0.5s;
+}
+
+.filterProds{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.filterProdsCols{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.filterProdsCols a{
+    text-decoration: none;
+}
+
+.filterProdsBtns{
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+}
+
+.filtering select{
+    height: 40px;
+    margin-top: 8px;
+}
+
+.filtering{
+    margin-top: 12px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.filtering button{
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+#filtrProdukts{
+    display: flex;
+    flex-direction: column;
+}
+
+#filtrProdukts h3{
+    margin-bottom: 0px;
+}
+
+#categoryIdArticle{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.productDelete{
+    display: flex;
+    align-items: center;
+}
+
+.filterProdBtns{
+    display: flex;
+    flex-direction: row;
+}
+
+.filterProdBtns a{
+    margin-right: 20px;
+}
+
+.catItem{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    padding: 2rem 1rem 1rem 1rem;
+    border-radius: 3px;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    flex-basis: 14%;
+    max-width: 30%;
+    text-align: justify;
+}
+
+.alertos{
+    display: flex;
+    position: absolute;
+    top: 36%;
+    left: 25%;
+    color: red;
+}
+
+.upravitBtn{
+    text-decoration: none;
+}
+
+#smazatItem{
+   
+}
+
+.prodCreate input{
+    width: 400px;
+    height: 30px;
+    margin-bottom: 20px;
+}
+
+.prodCreate select{
+    width: 405px;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.catCreate input{
+    width: 400px;
+    height: 30px;
+    margin-bottom: 20px;
+}
+
+.catCreate select{
+    width: 405px;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.profileLogout{
+    display: flex;
+    flex-direction: row;
+}
+
+#objbtn{
+    margin-right: 1rem;
+}
+
+.filterBtnss{
+    display: flex;
+    justify-content: center;
+}
+
+.filterBtnss a{
+    text-align: center;
+    margin: 1rem;
+}
+
+.nadpisOrdr{
+    color: #9B55CA;
+}
+
+textarea{
+    margin-bottom: 20px;
+}
+
+@media(max-width:1400px){
+    .filterProds{
+        flex-direction: column;
+    }
+
+    .filterBtnss{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .filterBtnss a{
+        width: 350px;
+    }
+
+    #orderos{
+        flex-direction: column;
+    }
+
+    .objednavky{
+        margin-left: 0px;
+    }
+
+    .objbtn{
+        margin-top: 0px
+    }
+
+    .filterProdBtns{
+        flex-direction: column;
+        width: 350px;
+    }
+
+    .filtering button{
+        width: 350px;
+        margin-left: 0px;
+    }
+
+    .filtering select{
+        width: 350px;
+    }
+
+    .filtering{
+        width: 350px;
+    }
+
+    .filterProdBtns a{
+        margin-right: 0px;
+        margin-bottom: 5px;
+    }
+
+    .filterProdsCols{
+        align-items: center;
+    }
+
+    #filtrProdukts{
+        flex-direction: column;
+    }
+
+    .filtering{
+        flex-direction: column;
+    }
+
+    #objbtn{
+        width: 85px;
+    }
+
+    #editDelivery input, #editDelivery button{
+        width: 100%;
+    }
+
+    #editProfile input, #editProfile button{
+        width: 100%;
+    }
+
+    .profileSection{
+        display: flex;
+        text-align: center;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .profileSection article:last-child {
+        margin-left: 0px;
+    }
+
+    .divColumn p{
+        text-align: left;
+        margin-left: 1.6rem;
+    }
+
+    .adminOdkazy{
+        width: 300px;
+        text-align: left;
+    }
+
+    .adminOdkazy h3{
+        text-align: center;
+    }
+
+    .adminOdkazy a{
+        margin-left: 1.6rem;
+    }
+
+    .addressInput{
+        width: 98%;
+        height: 25px;
+        font-size: 1em;
+    }
+}
+
+@media(max-width:800px){
+
+    .filtering{
+        width: 350px;
+    }
+    
+    .filtering select{
+        width: 350px;
+    }
+
+    .divRow{
+        flex-direction: column;
+    }
+
+    #categoryIdArticle{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .productSection{
+        flex-direction: column;
+    }
+
+    .filterProds{
+        flex-direction: column;
+    }
+
+    .filterProdBtns{
+        flex-direction: column;
+    }
+
+    #filtrProdukts{
+        flex-direction: column;
+    }
+
+    .filtering{
+        flex-direction: column;
+    }
+
+    .filterProdBtns a{
+        margin-right: 0px;
+        margin-bottom: 5px;
+    }
+
+    .filtering button{
+        margin-left: 0px;
+    }
+
+    .profP{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .divRow{
+        align-items: center;
+    }
+}
